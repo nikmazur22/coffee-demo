@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Зерно — кофейня</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#17352a;--m:#f5f1e8;--t:#1d211e;--c:#e3a857}*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font:16px/1.65 Manrope,system-ui,sans-serif;background:var(--m);color:var(--t)}
+h1,h2,h3,.logo{font-family:"Playfair Display",Georgia,serif;line-height:1.12}a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}
+nav{position:absolute;left:0;right:0;display:flex;justify-content:space-between;padding:22px 6%;color:#fff;z-index:2}.logo{font-size:28px}nav div{display:flex;gap:22px;align-items:center}
+.hero{min-height:92vh;display:flex;align-items:flex-end;padding:0 6% 9vh;color:#fff;background:linear-gradient(rgba(10,20,15,.35),rgba(10,20,15,.75)),url("images/hero.jpg") 35% center/cover,var(--g)}
+h1{font-size:clamp(46px,9vw,112px);max-width:11ch}.hero p{font-size:19px;margin:18px 0 28px;max-width:36ch}.btn{display:inline-block;background:var(--c);color:var(--t);padding:14px 30px;border-radius:40px;font-weight:600}
+section{padding:90px 6%}h2{font-size:clamp(34px,5vw,56px);margin-bottom:28px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.about img{height:540px;border-radius:300px 300px 0 0}
+.menu{background:var(--g);color:var(--m)}.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:50px}h3{font-size:26px;color:var(--c);margin-bottom:14px}ul{list-style:none;padding:0}li{display:flex;align-items:baseline;gap:8px;padding:9px 0}li i{flex:1;border-bottom:1px dotted #ffffff55}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:8px}.gal img{height:360px}
+.visit{text-align:center}.visit p{margin-bottom:8px}.visit .btn{margin-top:22px}footer{background:var(--g);color:var(--m);text-align:center;padding:26px;font-size:13px}
+@media(max-width:760px){.about,.cols{grid-template-columns:1fr;gap:32px}.about img{height:380px}.gal{grid-template-columns:1fr 1fr}.gal img{height:220px}nav div a:not(:last-child){display:none}section{padding:60px 6%}}
+</style></head><body>
+<nav><a class="logo" href="#">Зерно</a><div><a href="#about">О нас</a><a href="#menu">Меню</a><a href="#visit">Как найти</a></div></nav>
+<header class="hero"><div><h1>Кофе, ради которого хочется остаться</h1><p>Свежая обжарка, тёплая выпечка и столик у окна.</p><a class="btn" href="#menu">Посмотреть меню</a></div></header>
+<section class="about" id="about"><img src="images/about.jpg" alt="Кофейня сверху"><div><h2>Место, где не торопят</h2><p>Варим эспрессо и фильтр, взбиваем молоко под латте-арт и подаём всё с улыбкой. Приходите поработать, встретиться с друзьями или взять стаканчик с собой.</p></div></section>
+<section class="menu" id="menu"><h2>Меню</h2><div class="cols"><div><h3>Кофе</h3><ul><li><span>Эспрессо</span><i></i><b>45 ₴</b></li><li><span>Американо</span><i></i><b>55 ₴</b></li><li><span>Капучино</span><i></i><b>75 ₴</b></li><li><span>Латте</span><i></i><b>85 ₴</b></li><li><span>Флэт уайт</span><i></i><b>90 ₴</b></li><li><span>Раф ванильный</span><i></i><b>110 ₴</b></li></ul></div><div><h3>Холодное</h3><ul><li><span>Айс латте</span><i></i><b>95 ₴</b></li><li><span>Колд брю</span><i></i><b>105 ₴</b></li><li><span>Эспрессо-тоник</span><i></i><b>110 ₴</b></li></ul></div><div><h3>К кофе</h3><ul><li><span>Круассан</span><i></i><b>70 ₴</b></li><li><span>Чизкейк</span><i></i><b>120 ₴</b></li><li><span>Печенье с шоколадом</span><i></i><b>55 ₴</b></li></ul></div></div></section>
+<div class="gal"><img src="images/gallery1.jpg" alt="Кофе со льдом и выпечка"><img src="images/gallery2.jpg" alt="Эспрессо льётся в стакан"><img src="images/gallery3.jpg" alt="Чашка под кофемашиной"><img src="images/gallery4.jpg" alt="Светлый зал с растениями"></div>
+<section class="visit" id="visit"><h2>Заходите к нам</h2><p>Ежедневно с 8:00 до 21:00</p><p>ул. Ваша, 1, ваш город</p><a class="btn" href
